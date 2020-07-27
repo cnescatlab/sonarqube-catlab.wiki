@@ -10,3 +10,7 @@ Wiki of the pre-configured SonarQube image of CNES LEQUAL.
 1. Admin password
     * file: eus_admin.bash
     * purpose: check that no one can log in as admin with the default password (namely "admin")
+
+## Useful notes
+
+* With SonarQube 7, environment variables names start with `SONARQUBE_` but with SonarQube 8, they apparently start with `SONAR_`.
